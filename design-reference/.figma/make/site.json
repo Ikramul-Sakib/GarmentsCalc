@@ -1,0 +1,10 @@
+{
+  "description": "An offline calculator suite for garment and textile professionals, supporting production, costing, quality, fabric, and yarn calculations with saved results and formulas.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

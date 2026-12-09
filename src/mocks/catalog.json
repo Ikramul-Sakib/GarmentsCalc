@@ -1,0 +1,202 @@
+[
+  {
+    "id": "Y01",
+    "name": "Yarn length"
+  },
+  {
+    "id": "Y02",
+    "name": "Yarn weight"
+  },
+  {
+    "id": "Y03",
+    "name": "Yarn count (Tex)"
+  },
+  {
+    "id": "Y04",
+    "name": "Ne to Tex"
+  },
+  {
+    "id": "Y05",
+    "name": "Tex to Denier"
+  },
+  {
+    "id": "Y06",
+    "name": "Yarn consumption"
+  },
+  {
+    "id": "F01",
+    "name": "Fabric GSM"
+  },
+  {
+    "id": "F02",
+    "name": "Fabric weight"
+  },
+  {
+    "id": "F03",
+    "name": "Fabric length"
+  },
+  {
+    "id": "F04",
+    "name": "Fabric consumption"
+  },
+  {
+    "id": "F05",
+    "name": "Fabric shrinkage"
+  },
+  {
+    "id": "F06",
+    "name": "Fabric width conversion"
+  },
+  {
+    "id": "F07",
+    "name": "Fabric wastage"
+  },
+  {
+    "id": "P01",
+    "name": "Daily production target"
+  },
+  {
+    "id": "P02",
+    "name": "Hourly production target"
+  },
+  {
+    "id": "P03",
+    "name": "Line efficiency"
+  },
+  {
+    "id": "P04",
+    "name": "Production capacity"
+  },
+  {
+    "id": "P05",
+    "name": "Production achievement"
+  },
+  {
+    "id": "P06",
+    "name": "Machine productivity"
+  },
+  {
+    "id": "P07",
+    "name": "Remaining production"
+  },
+  {
+    "id": "C01",
+    "name": "Yarn cost"
+  },
+  {
+    "id": "C02",
+    "name": "Fabric cost"
+  },
+  {
+    "id": "C03",
+    "name": "Trims cost"
+  },
+  {
+    "id": "C04",
+    "name": "CM cost"
+  },
+  {
+    "id": "C05",
+    "name": "Garments cost"
+  },
+  {
+    "id": "C06",
+    "name": "Profit margin"
+  },
+  {
+    "id": "C07",
+    "name": "Total order cost"
+  },
+  {
+    "id": "K01",
+    "name": "Marker efficiency"
+  },
+  {
+    "id": "K02",
+    "name": "Marker length"
+  },
+  {
+    "id": "K03",
+    "name": "Cutting ratio"
+  },
+  {
+    "id": "K04",
+    "name": "Cutting quantity"
+  },
+  {
+    "id": "K05",
+    "name": "Cutting wastage"
+  },
+  {
+    "id": "I01",
+    "name": "SMV"
+  },
+  {
+    "id": "I02",
+    "name": "SAM"
+  },
+  {
+    "id": "I03",
+    "name": "Basic time"
+  },
+  {
+    "id": "I04",
+    "name": "Manpower requirement"
+  },
+  {
+    "id": "I05",
+    "name": "Machine requirement"
+  },
+  {
+    "id": "I06",
+    "name": "Takt time"
+  },
+  {
+    "id": "I07",
+    "name": "Line balancing efficiency"
+  },
+  {
+    "id": "Q01",
+    "name": "DHU"
+  },
+  {
+    "id": "Q02",
+    "name": "Defective percentage"
+  },
+  {
+    "id": "Q03",
+    "name": "Rejection rate"
+  },
+  {
+    "id": "Q04",
+    "name": "Quality pass rate"
+  },
+  {
+    "id": "Q05",
+    "name": "Alteration percentage"
+  },
+  {
+    "id": "U01",
+    "name": "Meter / Yard"
+  },
+  {
+    "id": "U02",
+    "name": "Inch / Centimeter"
+  },
+  {
+    "id": "U03",
+    "name": "Kilogram / Gram"
+  },
+  {
+    "id": "U04",
+    "name": "Pound / Kilogram"
+  },
+  {
+    "id": "U05",
+    "name": "Dozen / Pieces"
+  },
+  {
+    "id": "U06",
+    "name": "Feet / Meter"
+}
+]

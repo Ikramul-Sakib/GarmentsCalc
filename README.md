@@ -1,56 +1,41 @@
-# Welcome to your Expo app 👋
+# GarmentsCalc
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+An offline Android calculator for garments and textile work. Search 50 formulas across eight categories in English or Bangla. Version 1 enables 24 formulas; the others are marked **Pending review**. Calculations, favorites, settings and saved history stay on the device. No account is required.
 
-## Get started
+## Run locally
 
-1. Install dependencies
+Use Node.js 24 LTS and npm (the integration tests use Node's built-in SQLite). From the project root:
 
-   ```bash
-   npm install
-   ```
-
-2. Start the app
-
-   ```bash
-   npx expo start
-   ```
-
-In the output, you'll find options to open the app in a
-
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
-
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```sh
+npm ci
+npx expo start
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+Open the project on an Android device with an SDK 58-compatible Expo Go or development build. Development requires access to Metro; a standalone APK does not. The app uses Expo Router, React Native Paper, TypeScript and expo-sqlite.
 
-### Other setup steps
+## Using the app
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+- Open Home or Calculators, choose an enabled formula, enter values and units, then tap **Calculate**. Editing an input invalidates the old result.
+- Tap **Save** to keep a snapshot, or enable auto-save in Settings. History displays the originally saved result; **Reuse inputs** does not recalculate until you tap Calculate.
+- Settings controls language, theme, display precision and auto-save. Display rounding does not change stored values.
+- Settings → Backup exports unencrypted JSON through the system share sheet. Backups may contain sensitive business data. Import previews record counts and requires confirmation before replacing history, favorites and settings. The file size limit is 5 MiB.
 
-## Learn more
+## Check and build
 
-To learn more about developing your project with Expo, look at the following resources:
+```sh
+npx tsc --noEmit
+npx jest
+npx expo-doctor
+```
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Android identity: **GarmentsCalc**, package **com.garmentscalc.app**, version **1.0.0**, version code **1**. Confirm package availability before first store publication. Launcher and splash assets are local.
 
-## Join the community
+From an authenticated Expo account, link the project to EAS on first use, then choose the intended build:
 
-Join our community of developers creating universal apps.
+```sh
+npx eas-cli@latest login
+npx eas-cli@latest build --platform android --profile preview
+npx eas-cli@latest build --platform android --profile production
+```
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Preview builds an internally distributed APK for direct installation. Production builds an AAB for store distribution. EAS cloud builds require network access; app runtime does not. Keep signing credentials private. Before distribution, install the signed APK on a physical phone and complete the outstanding checks in the [acceptance report](docs/test-report.md). The [project specifications](docs/) define the release gate.

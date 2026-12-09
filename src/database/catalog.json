@@ -1,0 +1,252 @@
+[
+  {
+    "id": "Y01",
+    "name": "Yarn length",
+    "note": "L (m) = mass (g) x 1000 / tex"
+  },
+  {
+    "id": "Y02",
+    "name": "Yarn weight",
+    "note": "mass (g) = length (m) x tex / 1000"
+  },
+  {
+    "id": "Y03",
+    "name": "Yarn count (Tex)",
+    "note": "tex = mass (g) x 1000 / length (m)"
+  },
+  {
+    "id": "Y04",
+    "name": "Ne to Tex",
+    "note": "tex = 590.541 / Ne (English cotton count)"
+  },
+  {
+    "id": "Y05",
+    "name": "Tex to Denier",
+    "note": "denier = 9 x tex"
+  },
+  {
+    "id": "Y06",
+    "name": "Yarn consumption",
+    "note": "Requires knit/weave construction, waste and process conventions."
+  },
+  {
+    "id": "F01",
+    "name": "Fabric GSM",
+    "note": "GSM = specimen mass (g) / specimen area (m²)"
+  },
+  {
+    "id": "F02",
+    "name": "Fabric weight",
+    "note": "kg = area (m²) x GSM / 1000"
+  },
+  {
+    "id": "F03",
+    "name": "Fabric length",
+    "note": "m = mass (kg) x 1000 / (GSM x open width (m))"
+  },
+  {
+    "id": "F04",
+    "name": "Fabric consumption",
+    "note": "Requires garment pattern, size mix, fabric form and allowances."
+  },
+  {
+    "id": "F05",
+    "name": "Fabric shrinkage",
+    "note": "% = (original length - final length) / original length x 100"
+  },
+  {
+    "id": "F06",
+    "name": "Fabric width conversion",
+    "note": "cm = inches x 2.54; reverse divides by 2.54"
+  },
+  {
+    "id": "F07",
+    "name": "Fabric wastage",
+    "note": "% = waste mass / issued mass x 100 (same units)"
+  },
+  {
+    "id": "P01",
+    "name": "Daily production target",
+    "note": "floor(workers x net minutes x efficiency / 100 / SMV)"
+  },
+  {
+    "id": "P02",
+    "name": "Hourly production target",
+    "note": "floor(workers x net minutes per hour x efficiency / 100 / SMV)"
+  },
+  {
+    "id": "P03",
+    "name": "Line efficiency",
+    "note": "% = accepted output x SMV / available labor minutes x 100"
+  },
+  {
+    "id": "P04",
+    "name": "Production capacity",
+    "note": "floor(available labor minutes x planned efficiency / 100 / SMV)"
+  },
+  {
+    "id": "P05",
+    "name": "Production achievement",
+    "note": "% = actual output / target output x 100"
+  },
+  {
+    "id": "P06",
+    "name": "Machine productivity",
+    "note": "pieces / machine operating hours; define active machine-hours"
+  },
+  {
+    "id": "P07",
+    "name": "Remaining production",
+    "note": "max(0, target - completed); report overage separately"
+  },
+  {
+    "id": "C01",
+    "name": "Yarn cost",
+    "note": "required mass (kg) x price per kg"
+  },
+  {
+    "id": "C02",
+    "name": "Fabric cost",
+    "note": "required mass (kg) x price per kg OR length x price per m"
+  },
+  {
+    "id": "C03",
+    "name": "Trims cost",
+    "note": "sum(quantity per garment x unit price) in same currency"
+  },
+  {
+    "id": "C04",
+    "name": "CM cost",
+    "note": "Requires factory labor/overhead rate and time basis."
+  },
+  {
+    "id": "C05",
+    "name": "Garments cost",
+    "note": "Sum approved non-overlapping per-piece cost components."
+  },
+  {
+    "id": "C06",
+    "name": "Profit margin",
+    "note": "% = (selling price - total cost) / selling price x 100"
+  },
+  {
+    "id": "C07",
+    "name": "Total order cost",
+    "note": "quantity x per-piece cost + non-included fixed costs"
+  },
+  {
+    "id": "K01",
+    "name": "Marker efficiency",
+    "note": "% = pattern area / marker area x 100"
+  },
+  {
+    "id": "K02",
+    "name": "Marker length",
+    "note": "Requires approved layout/width and actual marker method."
+  },
+  {
+    "id": "K03",
+    "name": "Cutting ratio",
+    "note": "Normalize planned size counts by common divisor; confirm policy."
+  },
+  {
+    "id": "K04",
+    "name": "Cutting quantity",
+    "note": "lays x plies per lay x complete garments per marker (uniform lays)"
+  },
+  {
+    "id": "K05",
+    "name": "Cutting wastage",
+    "note": "% = cutting waste / issued fabric mass x 100"
+  },
+  {
+    "id": "I01",
+    "name": "SMV",
+    "note": "Requires approved work measurement and allowance convention."
+  },
+  {
+    "id": "I02",
+    "name": "SAM",
+    "note": "Requires factory definition; may be synonymous with SMV."
+  },
+  {
+    "id": "I03",
+    "name": "Basic time",
+    "note": "observed time x performance rating / 100 (method review)"
+  },
+  {
+    "id": "I04",
+    "name": "Manpower requirement",
+    "note": "ceil(target x SMV / (net minutes x efficiency / 100))"
+  },
+  {
+    "id": "I05",
+    "name": "Machine requirement",
+    "note": "Requires operation-level work content, capacity and machine type."
+  },
+  {
+    "id": "I06",
+    "name": "Takt time",
+    "note": "net available production time / customer demand (same period)"
+  },
+  {
+    "id": "I07",
+    "name": "Line balancing efficiency",
+    "note": "% = total task time / (stations x cycle time) x 100"
+  },
+  {
+    "id": "Q01",
+    "name": "DHU",
+    "note": "defects / inspected units x 100; may exceed 100"
+  },
+  {
+    "id": "Q02",
+    "name": "Defective percentage",
+    "note": "defective units / inspected units x 100"
+  },
+  {
+    "id": "Q03",
+    "name": "Rejection rate",
+    "note": "rejected units / inspected units x 100"
+  },
+  {
+    "id": "Q04",
+    "name": "Quality pass rate",
+    "note": "passed units / inspected units x 100"
+  },
+  {
+    "id": "Q05",
+    "name": "Alteration percentage",
+    "note": "units requiring alteration / inspected units x 100"
+  },
+  {
+    "id": "U01",
+    "name": "Meter / Yard",
+    "note": "1 yard = 0.9144 m"
+  },
+  {
+    "id": "U02",
+    "name": "Inch / Centimeter",
+    "note": "1 inch = 2.54 cm"
+  },
+  {
+    "id": "U03",
+    "name": "Kilogram / Gram",
+    "note": "1 kg = 1000 g"
+  },
+  {
+    "id": "U04",
+    "name": "Pound / Kilogram",
+    "note": "1 lb = 0.45359237 kg"
+  },
+  {
+    "id": "U05",
+    "name": "Dozen / Pieces",
+    "note": "1 dozen = 12 pieces"
+  },
+  {
+    "id": "U06",
+    "name": "Feet / Meter",
+    "note": "1 ft = 0.3048 m"
+  }
+]
